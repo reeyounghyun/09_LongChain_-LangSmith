@@ -5,7 +5,7 @@ description = "LangChain 기초와 RAG"
 requires-python = ">=3.14"
 dependencies = [
     "ipykernel>=7.4.0",
-    "langchain>=1.4.7",
+    "langchain>=1.4.7", 
     "langchain-chroma>=1.1.0",
     "langchain-openai>=1.7.3",
     "langchain-text-splitters>=1.1.3",
